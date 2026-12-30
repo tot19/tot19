@@ -1,43 +1,29 @@
-## Hi there 👋
+# Making systems do more with less.
 
-<h3 align="center">Python Developer | DevOps Enthusiast | HashiCorp Vault & Ansible Expert</h3>
+I’m interested in building reliable, efficient software and removing unnecessary work from the systems we depend on. My focus is where infrastructure, performance engineering, developer tooling and applied AI meet.
 
-<p align="center">
-    <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge" />
-    <img src="https://img.shields.io/badge/-HashiCorp%20Vault-623CE4?logo=vault&logoColor=white&style=for-the-badge" />
-    <img src="https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white&style=for-the-badge" />
-    <img src="https://img.shields.io/badge/-DevOps-0A66C2?logo=devops&logoColor=white&style=for-the-badge" />
-    <img src="https://img.shields.io/badge/-OpenShift-EE0000?logo=redhatopenshift&logoColor=white&style=for-the-badge" />
-</p>
+## What I care about
 
-<!-- About Section -->
-## 🧑‍💻 About Me
-- 🌟 **Passionate about:** Automating workflows, managing secrets, and enhancing infrastructure with HashiCorp Vault, Ansible, and Python.
-- 🎯 **Current Focus:** Building DevOps solutions to streamline CI/CD processes, improve security, and increase efficiency in organizations.
-- 🌱 **Learning:** Advanced HashiCorp Vault integrations and building scalable automation scripts in Python.
-- 🛡️ **Infrastructure Support:** Experienced in supporting DNS, LDAP, and MFA with both Linux and Windows servers.
-- 📜 **Certifications:** 
-  - **Red Hat Certified System Administrator (RHCSA)**
-  - **Red Hat Certified Engineer (RHCE)**
-  - **Microsoft Certified: Azure Administrator Associate (AZ-104)**
-- 🎨 **Hobbies:** baseball, bouldering, and traveling. 
+- **Systems engineering:** distributed systems, networking, observability, Kubernetes and automation.
+- **Performance and efficiency:** finding wasted CPU cycles, allocations and I/O, then proving the improvement on realistic workloads.
+- **Software quality:** reproducible tests, property-based testing, formal models where useful, and secure software supply chains.
+- **Agent systems:** durable workflows, memory and evaluation, and tools that help people solve operational problems reliably.
 
-<!-- GitHub Stats -->
-## 📊 GitHub Stats
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=tot19&show_icons=true&theme=radical" alt="GitHub Stats" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=tot19&theme=radical" alt="GitHub Streak" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tot19&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+## Open-source work
 
+A few examples of merged improvements:
 
-<!-- GitHub Activity Graph -->
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tot19&theme=react-dark)
+- [ast-grep](https://github.com/ast-grep/ast-grep/pull/3247): reduce unnecessary work in structural search.
+- [govex](https://github.com/govex-go/govex/pull/478): skip formatting generated code that the checker discards.
+- [Archy](https://github.com/hslee16/Archy/pull/2097): reuse a dependency graph instead of rebuilding it.
 
+[More contributions, issue reports, benchmark evidence and release tracking →](https://github.com/tot19/performance-energy-savings)
 
-<!-- DevOps Tools Section -->
-## 🔧 DevOps Tools I Use
-- **HashiCorp Vault**: Managing secrets and secure access controls.
-- **Ansible**: Automating tasks and streamlining operations.
-- **CI/CD Tools**: GitHub Actions, Puppet, Ansible Automation Platform, and more.
-- **Containerization**: Podman and OpenShift for scalable deployments.
+## Projects
+
+| Project | Focus |
+| --- | --- |
+| [Performance &amp; energy savings](https://github.com/tot19/performance-energy-savings) | Help open-source software consume less electricity; distinguish measured performance from verified energy savings. |
+| [Relay](https://github.com/tot19/relay) | An experimental self-hosted reference lab for durable, collaborative operations agents. |
+
+**Measure first. Preserve correctness. Make the result reproducible.**
