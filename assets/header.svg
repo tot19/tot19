@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210" role="img" aria-labelledby="title desc">
+<title id="title">tot19 | Systems, performance, automation</title>
+<desc id="desc">Open-source engineering across infrastructure, performance and applied AI.</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#223140" stroke-width=".7" opacity=".55"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#101b27"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="819" height="209" rx="13" fill="url(#bg)" stroke="#354457"/>
+<rect x="1" y="1" width="818" height="208" rx="13" fill="url(#grid)"/>
+<path d="M30 30h27" stroke="#71e5b5" stroke-width="3" stroke-linecap="round"/>
+<text x="67" y="35" font-family="monospace" font-size="15" font-weight="bold" fill="#71e5b5">tot19 / engineering</text>
+<g font-family="system-ui, sans-serif" fill="#f2f5f9" font-size="34" font-weight="700" letter-spacing="-1">
+<text x="30" y="85">Systems. Performance.</text>
+<text x="30" y="127">Automation.</text>
+</g>
+<text x="32" y="160" font-family="system-ui, sans-serif" font-size="15" fill="#a6b9cc">Open source · Infrastructure · Applied AI</text>
+<g font-family="monospace" font-size="13" fill="#a9c6da">
+<rect x="554" y="30" width="224" height="43" rx="6" fill="#142333" stroke="#405e73"/>
+<path d="M570 56l8-12 8 18 8-13 7 7" stroke="#7cc7f3" fill="none" stroke-width="2"/>
+<text x="614" y="56">MEASURE</text>
+<path d="M666 73v12" stroke="#506b82" stroke-width="2"/>
+<rect x="554" y="85" width="224" height="43" rx="6" fill="#142333" stroke="#405e73"/>
+<path d="M572 112h27m-20-15v15m8-9v9m8-20v20" stroke="#7cc7f3" fill="none" stroke-width="2"/>
+<text x="614" y="111">OPTIMIZE</text>
+<path d="M666 128v12" stroke="#506b82" stroke-width="2"/>
+<rect x="554" y="140" width="224" height="43" rx="6" fill="#132a29" stroke="#427f72"/>
+<path d="m573 161 8 8 16-17" stroke="#71e5b5" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="614" y="166" fill="#71e5b5">VERIFY</text>
+</g>
+</svg>

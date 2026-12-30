@@ -1,29 +1,26 @@
-# Making systems do more with less.
+![tot19 | Systems, performance, automation. Open source, infrastructure and applied AI.](assets/header.svg)
 
-I’m interested in building reliable, efficient software and removing unnecessary work from the systems we depend on. My focus is where infrastructure, performance engineering, developer tooling and applied AI meet.
+## Technical focus
 
-## What I care about
+| Area | What I work on |
+| :--- | :--- |
+| **Infrastructure** | Linux · networking · Kubernetes · distributed systems |
+| **Observability** | Metrics · logs · traces · telemetry pipelines |
+| **Efficiency** | Profiling · CPU and memory · release-build benchmarks |
+| **Software quality** | Property-based tests · formal verification · reproducible builds · supply-chain security |
+| **Applied AI** | Agent orchestration · durable workflows · MCP · memory and evaluation |
 
-- **Systems engineering:** distributed systems, networking, observability, Kubernetes and automation.
-- **Performance and efficiency:** finding wasted CPU cycles, allocations and I/O, then proving the improvement on realistic workloads.
-- **Software quality:** reproducible tests, property-based testing, formal models where useful, and secure software supply chains.
-- **Agent systems:** durable workflows, memory and evaluation, and tools that help people solve operational problems reliably.
+## Open-source contributions
 
-## Open-source work
+![Selected merged changes: govex −51.3%, Archy −43.3%, ast-grep −17.0% CPU time on tested workloads.](assets/cpu-evidence.svg)
 
-A few examples of merged improvements:
+[govex #478](https://github.com/govex-go/govex/pull/478) · [Archy #2097](https://github.com/hslee16/Archy/pull/2097) · [ast-grep #3247](https://github.com/ast-grep/ast-grep/pull/3247) · [Full evidence & methodology](https://github.com/tot19/performance-energy-savings/blob/main/EVIDENCE.md)
 
-- [ast-grep](https://github.com/ast-grep/ast-grep/pull/3247): reduce unnecessary work in structural search.
-- [govex](https://github.com/govex-go/govex/pull/478): skip formatting generated code that the checker discards.
-- [Archy](https://github.com/hslee16/Archy/pull/2097): reuse a dependency graph instead of rebuilding it.
+## Current projects
 
-[More contributions, issue reports, benchmark evidence and release tracking →](https://github.com/tot19/performance-energy-savings)
+| Project | What it does |
+| :--- | :--- |
+| [**Performance & energy savings ↗**](https://github.com/tot19/performance-energy-savings) | Reduce unnecessary computation in open-source software. Track findings, benchmarks, releases and attributable energy savings. |
+| [**Relay ↗**](https://github.com/tot19/relay) | Self-hosted reference lab for collaborative operations agents: durable execution, isolated tool access, memory and evaluation. |
 
-## Projects
-
-| Project | Focus |
-| --- | --- |
-| [Performance &amp; energy savings](https://github.com/tot19/performance-energy-savings) | Help open-source software consume less electricity; distinguish measured performance from verified energy savings. |
-| [Relay](https://github.com/tot19/relay) | An experimental self-hosted reference lab for durable, collaborative operations agents. |
-
-**Measure first. Preserve correctness. Make the result reproducible.**
+**Languages & tools:** Python · Go · Rust · Linux · Kubernetes · Prometheus · OpenTelemetry · GitHub Actions

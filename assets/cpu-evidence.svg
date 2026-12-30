@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-labelledby="title desc">
+<title id="title">Selected merged changes: CPU time relative to baseline</title>
+<desc id="desc">govex reduced CPU time 51.3 percent, Archy 43.3 percent, ast-grep 17 percent on their respective tested workloads. These are not measured energy savings.</desc>
+<rect x=".5" y=".5" width="819" height="229" rx="11" fill="#101923" stroke="#354457"/>
+<g font-family="system-ui, sans-serif">
+<text x="25" y="30" fill="#f2f5f9" font-weight="600" font-size="16">CPU time · matched workloads</text>
+<text x="795" y="30" text-anchor="end" fill="#a6b9cc" font-size="12">AFTER (GREEN) · BASELINE = 100%</text>
+<g fill="#e7edf6" font-size="15" font-weight="600">
+<text x="25" y="68">govex</text><text x="25" y="114">Archy</text><text x="25" y="160">ast-grep</text>
+</g>
+<g fill="#a6b9cc" font-size="11">
+<text x="25" y="83">CLI website check</text><text x="25" y="129">Django CLI check</text><text x="25" y="175">Structural query</text>
+</g>
+<g fill="#2b3b4d"><rect x="225" y="57" width="425" height="19" rx="4"/><rect x="225" y="103" width="425" height="19" rx="4"/><rect x="225" y="149" width="425" height="19" rx="4"/></g>
+<g fill="#71e5b5"><rect x="225" y="57" width="207" height="19" rx="4"/><rect x="225" y="103" width="241" height="19" rx="4"/><rect x="225" y="149" width="353" height="19" rx="4"/></g>
+<g text-anchor="end" fill="#71e5b5" font-weight="700" font-size="22">
+<text x="795" y="75">−51.3%</text><text x="795" y="121">−43.3%</text><text x="795" y="167">−17.0%</text>
+</g>
+<path d="M25 190H795" stroke="#354457"/>
+<text x="25" y="211" fill="#a6b9cc" font-size="12">Measured CPU time on specific workloads · not measured electricity savings.</text>
+</g>
+</svg>
